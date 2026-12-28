@@ -2,7 +2,7 @@
 
 ## Install
 
-1.  **Download ZIP**, and unzip it.
+1. **Download ZIP**, and unzip it.
 2. Press Windows+R, enter `%LOCALAPPDATA%\VODKA\mods`, and open `Custom Characters` (create it if it is missing).
 3. Copy `Cal Kestis.character` into it.
 4. Start the game, press F3 and pick the character.
